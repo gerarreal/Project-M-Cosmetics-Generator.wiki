@@ -1,1 +1,0 @@
-Welcome to the Project M Cosmetics Generator wiki!
